@@ -1,2 +1,1 @@
-### Snap
 > Snap is a cli tool that allows you to backup and restore your database.
